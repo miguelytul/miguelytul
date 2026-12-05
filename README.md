@@ -61,14 +61,6 @@ A Java and Spring Boot application designed to monitor product prices, maintain 
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=miguelytul&show_icons=true&theme=midnight-purple&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=miguelytul&layout=compact&theme=midnight-purple&hide_border=true)
-
----
-
 ## 📫 Connect With Me
 
 - GitHub: [@miguelytul](https://github.com/miguelytul)
